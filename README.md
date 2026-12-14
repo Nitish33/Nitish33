@@ -3,7 +3,7 @@
 <img src="assets/title-sidekito.svg" alt="Sidekito" width="100%">
 
 <p align="center">
-  <a href="https://sidekito.com/"><img src="https://raw.githubusercontent.com/Nitish33/sidekito/HEAD/docs/features/images/app-overview.webp" alt="Sidekito beside a running simulator" width="100%"></a>
+  <a href="https://sidekito.com/"><img src="assets/sidekito-overview.webp" alt="Sidekito showing a simulator, its tool list and a marked-up screenshot" width="100%"></a>
 </p>
 
 <p align="center">
