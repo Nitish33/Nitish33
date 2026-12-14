@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/header.svg" alt="Hi, I'm Nitish. I debug React Native apps, so I built the debugger: Sidekito." width="100%"></p>
+<p align="center"><img src="assets/header.svg" alt="Hi, I'm Nitish. I build mobile apps with React Native, and tools that make them easier to debug." width="100%"></p>
 
 <img src="assets/title-sidekito.svg" alt="Sidekito" width="100%">
 

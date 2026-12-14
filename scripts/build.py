@@ -36,14 +36,14 @@ def header():
     greeting = "Hi, I'm Nitish"
     leaves = ""
     for x, size, color, delay, seconds in [
-            (60, 1.0, "#c2410c", 0, 7), (250, .7, "#b45309", 2.5, 9), (520, .8, "#d97706", 1, 8),
-            (650, 1.2, "#ea580c", 3.5, 10), (770, .9, "#c2410c", 5, 7.5)]:
+            (500, 1.0, "#c2410c", 0, 7), (570, .7, "#b45309", 2.5, 9), (640, .8, "#d97706", 1, 8),
+            (700, 1.2, "#ea580c", 3.5, 10), (760, .9, "#c2410c", 5, 7.5)]:
         leaves += (f'<g transform="translate({x} 0)"><g class="leaf" style="animation-delay:-{delay}s;'
                    f'animation-duration:{seconds}s"><path transform="scale({size})" d="{LEAF}" fill="{color}"/></g></g>')
     body = (f'<rect width="850" height="190" rx="12" fill="{BG}"/>{leaves}'
             f'<g class="a">{text(40, 78, greeting, 40, ORANGE, 800)}</g>'
-            f'<g class="b">{text(40, 118, "I debug React Native apps,", 20, TEXT)}</g>'
-            f'<g class="c">{text(40, 148, "so I built the debugger: Sidekito.", 20, GOLD, 600)}</g>')
+            f'<g class="b">{text(40, 118, "I build mobile apps with React Native,", 20, TEXT)}</g>'
+            f'<g class="c">{text(40, 148, "and tools that make them easier to debug.", 20, GOLD, 600)}</g>')
     style = ("@keyframes fall{0%{transform:translate(0,-30px) rotate(0);opacity:0}10%,80%{opacity:.9}"
              "100%{transform:translate(50px,200px) rotate(300deg);opacity:0}}"
              ".leaf{animation:fall 8s linear infinite}"
@@ -51,7 +51,7 @@ def header():
              ".a{animation:in .6s ease-out both}.b{animation:in .6s .5s ease-out both}"
              ".c{animation:in .6s 1s ease-out both}"
              "@media (prefers-reduced-motion:reduce){*{animation:none!important}.leaf{display:none}}")
-    save("header.svg", 850, 190, body, "Hi, I'm Nitish. I debug React Native apps, so I built the debugger: Sidekito.", style)
+    save("header.svg", 850, 190, body, "Hi, I'm Nitish. I build mobile apps with React Native, and tools that make them easier to debug.", style)
 
 
 def heading(name, title):
